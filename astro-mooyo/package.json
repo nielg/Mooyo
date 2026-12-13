@@ -25,7 +25,7 @@
     "sanity": "^5.14.1"
   },
   "devDependencies": {
-    "prettier": "^3.8.4",
+    "prettier": "^3.10.2",
     "prettier-plugin-astro": "^0.14.1"
   }
 }
