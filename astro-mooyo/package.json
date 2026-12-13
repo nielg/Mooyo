@@ -22,7 +22,7 @@
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
     "react-is": "^19.2.7",
-    "sanity": "^5.14.1"
+    "sanity": "^7.0.0"
   },
   "devDependencies": {
     "prettier": "^3.8.4",
