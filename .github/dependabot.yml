@@ -1,7 +1,16 @@
 version: 2
 
 updates:
+  # Astro Mooyo
   - package-ecosystem: "npm"
-    directory: "/"
+    directory: "/astro-mooyo"
     schedule:
       interval: "weekly"
+    open-pull-requests-limit: 10
+
+  # Studio Mooyo
+  - package-ecosystem: "npm"
+    directory: "/studio-mooyo"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 10
