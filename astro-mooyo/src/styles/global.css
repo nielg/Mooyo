@@ -162,6 +162,13 @@ ul.dashed-list li::before {
   display: inline-block;
 }
 
+ul.star-list li::before,
+ul.infinity-list li::before,
+ul.dashed-list li::before {
+  width: 1.5em;
+  display: inline-block;
+}
+
 ul.star-list li::before {
   content: "✦";
 }
