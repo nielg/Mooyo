@@ -3,7 +3,11 @@ import AanbodCard from "./AanbodCard.astro";
 import img1 from "@src/assets/aanbodCard/aanbod_1.jpg";
 import img2 from "@src/assets/aanbodCard/aanbod_2.jpg";
 import img3 from "@src/assets/aanbodCard/aanbod_3.jpg";
-import { getStaticPaths, getLangFromUrl, useTranslations } from "../i18n/utils";
+import {
+  getStaticPaths,
+  getLangFromUrl,
+  useTranslations,
+} from "@src/i18n/utils";
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 ---
@@ -14,19 +18,19 @@ const t = useTranslations(lang);
       title={t("Prices.title.individual")}
       text={t("aanbodCard.individual.text")}
       img={img1}
-      link="individual"
+      link="individuele_begeleiding"
     />
     <AanbodCard
-      title={t("Prices.title.workshops")}
-      text={t("aanbodCard.workshops.text")}
+      title={t("Prices.title.transformatief")}
+      text={t("aanbodCard.transformatief.text")}
       img={img2}
-      link="workshops"
+      link="transformatieve_belevingen"
     />
     <AanbodCard
       title={t("Prices.title.organizations")}
       text={t("aanbodCard.organizations.text")}
       img={img3}
-      link="organizations"
+      link="organisaties_teams"
     />
   </div>
 </section>

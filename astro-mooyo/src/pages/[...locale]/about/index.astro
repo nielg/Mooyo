@@ -15,7 +15,7 @@ const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 ---
 
-<Layout title={t("about.title")}>
+<Layout title={t("about.title")} description={t("about.description")}>
   <section class="s1 back-gray text-align-center">
     <h1 class="text-red">{t("about.s1.title")}</h1>
     <p class="text-black">{t("about.s1.text")}</p>
@@ -26,7 +26,7 @@ const t = useTranslations(lang);
       <Image
         class="img"
         src={afrika}
-        alt="Tekening van de zon"
+        alt={t("global.sunDrawing")}
         width={500}
         height={500}
         loading="eager"
@@ -54,7 +54,7 @@ const t = useTranslations(lang);
       <Image
         class="img"
         src={vuur_camping}
-        alt="Foto kamperen met kampvuur"
+        alt={t("global.campingPhoto")}
         width={1000}
         height={1000}
       />
